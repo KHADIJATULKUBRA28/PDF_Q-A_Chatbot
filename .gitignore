@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+env/
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Local vector database & generated data
+chroma_db/
+*.chroma/
+uploaded_pdfs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
